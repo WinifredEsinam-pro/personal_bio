@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winifred Kokosu - Student Bio</title>
+  <style>
+    /* Reset some defaults */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header / Hero */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #0077b6, #90e0ef);
+      color: white;
+    }
+
+    header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid white;
+      margin-bottom: 15px;
+      object-fit: cover;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    /* Main Layout */
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    /* Card Styles */
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      font-size: 1.3rem;
+      color: #0077b6;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .card ul li {
+      background: #e0f7fa;
+      margin: 6px 0;
+      padding: 8px 12px;
+      border-radius: 6px;
+    }
+
+    /* Contact links */
+    a {
+      color: #0077b6;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0077b6;
+      color: white;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <header>
+    <img src="C:\Users\Winifred\Documents\Projects\Web development\Personal_Bio\profile_pic.jpg" alt="My Profile Photo">
+    <h1>Winifred Kokosu</h1>
+    <p>Computer Science Student @ GCTU | Aspiring Web Developer</p>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Education -->
+    <section class="card">
+      <h2>🎓 Education</h2>
+      <p>
+        Ghana Communication Technology University (2015–2017)<br>
+        Bachelor’s Degree in Computer Science
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section class="card">
+      <h2>💻 Skills</h2>
+      <ul>
+        <li>Teamwork</li>
+        <li>Coding (HTML, CSS, Python Basics)</li>
+        <li>Communication</li>
+      </ul>
+    </section>
+
+    <!-- Hobbies -->
+    <section class="card">
+      <h2>🎨 Hobbies & Interests</h2>
+      <p>I enjoy designing graphics, listening to music, and occasionally following football.</p>
+    </section>
+
+    <!-- Contact -->
+    <section class="card">
+      <h2>📩 Contact</h2>
+      <p>Email: <a href="mailto:yourname@gmail.com">yourname@gmail.com</a></p>
+      <p>GitHub: <a href="#">github.com/yourprofile</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Winifred Kokosu | Student Bio
+  </footer>
+</body>
+</html>
